@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#FF4081</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#303F9F</color>
+    <string name="app_name">Lab8 Services</string>
+    <string name="chrono_section_title">Cronometru</string>
+    <string name="chrono_time_default">00:00</string>
+    <string name="mp3_section_title">MP3 Player</string>
+    <string name="mp3_status_paused">Paused</string>
+    <string name="mp3_status_playing">Playing</string>
+    <string name="mp3_status_stopped">Stopped</string>
+    <string name="pause_button">Pause</string>
+    <string name="play_button">Play</string>
+    <string name="start_service_button">Start</string>
+    <string name="stop_button">Stop</string>
+    <string name="stop_service_button">Stop</string>
+    <style name="Theme.Lab8" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorAccent">@color/colorAccent</item>
+    </style>
+</resources>

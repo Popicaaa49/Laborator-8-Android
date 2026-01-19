@@ -1,0 +1,31 @@
+R_DEF: Internal format may change without notice
+local
+color colorAccent
+color colorPrimary
+color colorPrimaryDark
+id chronoButtons
+id chronoTime
+id chronoTitle
+id mp3Buttons
+id mp3Status
+id mp3Title
+id pauseButton
+id playButton
+id startServiceButton
+id stopButton
+id stopServiceButton
+layout activity_main
+raw sample
+string app_name
+string chrono_section_title
+string chrono_time_default
+string mp3_section_title
+string mp3_status_paused
+string mp3_status_playing
+string mp3_status_stopped
+string pause_button
+string play_button
+string start_service_button
+string stop_button
+string stop_service_button
+style Theme.Lab8

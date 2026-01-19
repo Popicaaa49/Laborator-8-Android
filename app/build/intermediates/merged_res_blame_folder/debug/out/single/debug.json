@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.lab8.app-merged_res-21:/raw_sample.mp3.flat",
+        "source": "com.example.lab8.app-main-23:/raw/sample.mp3"
+    },
+    {
+        "merged": "com.example.lab8.app-merged_res-21:/layout_activity_main.xml.flat",
+        "source": "com.example.lab8.app-main-23:/layout/activity_main.xml"
+    }
+]
